@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Textos de São Josemaria</title>
+<meta name="theme-color" content="#0e7c72">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="carregando">
+
+<header class="topo">
+  <button id="bt-menu" class="ico" aria-label="Abrir menu">☰</button>
+  <div class="tit">
+    <h1>Textos de São Josemaria</h1>
+    <a href="https://escriva.org/pt-br/" target="_blank" rel="noopener">escriva.org</a>
+  </div>
+  <img class="foto-topo" src="foto.jpg" alt="São Josemaria">
+  <button id="bt-tema" class="ico" title="Alternar tema" aria-label="Alternar tema">◑</button>
+</header>
+
+<div id="drawer-fundo" class="drawer-fundo"></div>
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-topo">
+    <span class="marca">NP</span>
+    <button id="bt-fechar" class="ico" aria-label="Fechar menu">✕</button>
+  </div>
+  <nav id="drawer-nav" class="drawer-nav"></nav>
+  <div class="drawer-pe">
+    <button id="bt-instalar2" class="bt-instalar" hidden>Instalar aplicativo</button>
+    <p class="mut mini">Índice temático: escriva.org</p>
+  </div>
+</aside>
+
+<main>
+  <p id="aviso" class="aviso">Carregando os textos…</p>
+
+  <section id="v-home" class="view">
+    <div class="hero">
+      <h2>Textos de São Josemaria</h2>
+      <p class="mut">Caminho · Sulco · Forja · Amigos de Deus · É Cristo que Passa · Questões Atuais do Cristianismo</p>
+    </div>
+    <div id="grade-home" class="grade"></div>
+    <h3 class="sec">Obras</h3>
+    <div id="grade-obras" class="grade"></div>
+  </section>
+
+  <section id="v-indice" class="view hidden">
+    <div class="cab-pagina">
+      <h2>Índice temático</h2>
+      <p class="mut mini">Escolha um tema para ver os subtemas e as referências.</p>
+    </div>
+    <div class="duas" id="duas-indice">
+      <div class="col">
+        <span class="campo"><input id="filtro-temas" placeholder="Filtrar temas…" autocomplete="off"><button type="button" class="limpar" aria-label="Limpar">×</button></span>
+        <div id="lista-temas" class="lista"></div>
+      </div>
+      <div class="col" id="detalhe-tema"></div>
+    </div>
+  </section>
+
+  <section id="v-palavras" class="view hidden">
+    <div class="cab-pagina">
+      <h2>Buscar palavras</h2>
+      <p class="mut mini">Por palavras-chave ou por frase exata, em um ou mais livros.</p>
+    </div>
+    <div class="busca">
+      <div class="modos">
+        <label><input type="radio" name="modo" value="chave" checked> Palavras-chave</label>
+        <label><input type="radio" name="modo" value="exato"> Texto exato</label>
+      </div>
+      <div class="linha-q">
+        <span class="campo"><input id="q" placeholder="Buscar…" autocomplete="off"><button type="button" class="limpar" aria-label="Limpar">×</button></span>
+        <button id="bt-buscar" class="ok">Buscar</button>
+      </div>
+      <div id="obras-check" class="obras"></div>
+    </div>
+    <div id="res" class="res"></div>
+  </section>
+
+  <section id="v-pontos" class="view hidden">
+    <div class="cab-pagina">
+      <h2>Pontos</h2>
+      <p class="mut mini">Escolha o livro e digite o número ou um intervalo.</p>
+    </div>
+    <div class="busca">
+      <label for="sel-obra" class="rot">No livro:</label>
+      <select id="sel-obra"></select>
+      <div class="linha-q">
+        <input id="num" placeholder="Nº ou intervalo (40-43)" autocomplete="off">
+        <button id="bt-ir" class="ok">Abrir</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="v-livro" class="view hidden">
+    <div id="livro-topo" class="cabeca"></div>
+    <div id="livro-lista" class="pilha"></div>
+  </section>
+
+  <section id="v-manual" class="view hidden"><div class="cab-pagina"><h2>Manual</h2></div><div class="card manual">
+<h3>1. Objetivo do programa</h3><p>Localizar textos de São Josemaria nas obras publicadas: Caminho, Sulco, Forja, É Cristo que Passa, Amigos de Deus e Questões Atuais do Cristianismo.</p>
+<h3>2. Tipos de pesquisa</h3>
+<h4>a) Pelo índice remissivo das obras</h4><p>Abra <b>Índice temático</b>. Escolha um tema na lista ou digite no filtro: aparecem os temas que contêm o que foi digitado (ex.: “ens” mostra “Ensino”). Ao escolher o tema, veja as referências diretas e os aspectos particularmente destacados nas obras. Toque no número para ler o texto.</p><p><b>Ver uma lista com estes pontos:</b> mostra, juntos, os trechos dos pontos de um livro sobre o tema.</p><p><b>Veja também:</b> leva a outro tema relacionado. A lista mostra apenas temas e subtemas com referências.</p>
+<h4>b) Por palavras</h4><p>Abra <b>Buscar palavras</b>.</p><p><b>Texto exato:</b> busca os textos que contêm uma palavra (ex.: silêncio) ou uma expressão (ex.: alma sacerdotal).</p><p><b>Palavras-chave:</b> busca os textos que contêm todas as palavras digitadas (ex.: alegria graça).</p><p>Deixe um espaço entre as palavras, marque o tipo de pesquisa e os livros que interessam e toque em <b>Buscar</b>.</p><p>Os resultados aparecem separados por livro. Toque no número ou no trecho para ler o ponto completo, com as palavras pesquisadas em destaque. O botão × limpa a busca (e também o filtro do Índice temático).</p>
+<h4>c) Por pontos</h4><p>Abra <b>Pontos</b>, escolha o livro e digite o número do ponto ou um intervalo (ex.: 40-43).</p>
+<h4>d) Pelos livros</h4><p>No menu ☰, em <b>Obras</b>, toque num livro para percorrer todos os seus pontos.</p>
+<h3>3. Leitura de um ponto</h3>
+<p><b>←</b> volta à tela anterior. <b>‹</b> e <b>›</b> passam ao ponto anterior ou seguinte.</p>
+<p>O botão de copiar, ao lado das setas, copia o ponto completo com o nome do livro e o número.</p>
+<p>Abaixo do texto aparecem, quando houver, as referências da <b>Sagrada Escritura</b> e os <b>Temas relacionados</b>. Toque num tema para abri-lo.</p>
+<h3>4. Edição dos textos</h3><p>Os comandos ficam no menu ☰.</p>
+<p><b>Copiar:</b> copia o trecho selecionado. Sem seleção, copia os textos mostrados na tela. Depois, cole no Word (Ctrl+V).</p>
+<p><b>Colar:</b> cola o que foi copiado na caixa de Buscar palavras.</p>
+<p><b>Salvar:</b> grava o trecho selecionado, ou os textos da tela, num arquivo .RTF, que abre no Word. Em listas longas, toque antes em “Mostrar mais” para incluir outros textos.</p>
+<p><b>Abrir:</b> mostra um arquivo .RTF salvo por este programa, ou um arquivo .TXT.</p><h3>5. Outros recursos</h3><p>O botão <b>◑</b> alterna entre tema claro e escuro. <b>Instalar app</b>, na tela inicial, cria um atalho no aparelho, quando o navegador permite. Depois de aberto uma vez com internet, o app funciona também <b>sem internet</b>.</p></div></section>
+
+  <section id="v-arquivo" class="view hidden"><div class="cab-pagina"><h2 id="arq-nome"></h2></div><div id="arq-texto" class="card"></div></section>
+  <input type="file" id="arq" accept=".rtf,.txt" hidden>
+
+  <section id="v-leitura" class="view hidden"></section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
